@@ -1,0 +1,40 @@
+{
+  "id": "5a5c8ca9-eec5-4065-aecd-063e78f1575f",
+  "kind": "program",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Grey evening, one steady line",
+  "line": null,
+  "park_day": 9,
+  "made_at": "2026-12-22T20:31:26.290Z",
+  "body": {
+    "form": {
+      "kind": "grid",
+      "size": 0.6,
+      "count": 4
+    },
+    "space": {
+      "kind": "room",
+      "steps": 24,
+      "distance": 6
+    },
+    "warps": [
+      {
+        "kind": "ripple",
+        "rate": 0.5,
+        "amount": 0.2
+      }
+    ],
+    "colour": {
+      "by": "height",
+      "spread": 0.3,
+      "palette": "tin"
+    },
+    "finish": {
+      "tone": "plain",
+      "grain": 0.2,
+      "vignette": 0.1
+    }
+  }
+}
