@@ -1,0 +1,40 @@
+{
+  "id": "04d2f6d3-bce5-46b8-9ba9-6c78cc675167",
+  "kind": "program",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "rose bolt",
+  "line": null,
+  "park_day": 27,
+  "made_at": "2026-12-25T01:37:04.783Z",
+  "body": {
+    "form": {
+      "kind": "ring",
+      "size": 0.8,
+      "count": 5
+    },
+    "space": {
+      "kind": "room",
+      "steps": 24,
+      "distance": 6
+    },
+    "warps": [
+      {
+        "kind": "twist",
+        "rate": 0.5,
+        "amount": 0.3
+      }
+    ],
+    "colour": {
+      "by": "angle",
+      "spread": 0.4,
+      "palette": "tin"
+    },
+    "finish": {
+      "tone": "plain",
+      "grain": 0.2,
+      "vignette": 0.3
+    }
+  }
+}
