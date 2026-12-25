@@ -1,0 +1,40 @@
+{
+  "id": "b6be78e6-c801-4388-ae97-91b557155580",
+  "kind": "program",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Patch for the control room terminal",
+  "line": null,
+  "park_day": 27,
+  "made_at": "2026-12-25T03:28:09.883Z",
+  "body": {
+    "form": {
+      "kind": "grid",
+      "size": 0.6,
+      "count": 5
+    },
+    "space": {
+      "kind": "room",
+      "steps": 24,
+      "distance": 6
+    },
+    "warps": [
+      {
+        "kind": "ripple",
+        "rate": 0.8,
+        "amount": 0.3
+      }
+    ],
+    "colour": {
+      "by": "distance",
+      "spread": 0.4,
+      "palette": "lamp"
+    },
+    "finish": {
+      "tone": "plain",
+      "grain": 0.1,
+      "vignette": 0.2
+    }
+  }
+}
