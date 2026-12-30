@@ -1,0 +1,40 @@
+{
+  "id": "95c2ee0d-aaaf-4d41-a661-8de06936eb11",
+  "kind": "program",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Sim build fault: control room patch",
+  "line": null,
+  "park_day": 69,
+  "made_at": "2026-12-30T09:36:23.917Z",
+  "body": {
+    "form": {
+      "kind": "grid",
+      "size": 0.6,
+      "count": 4
+    },
+    "space": {
+      "kind": "room",
+      "steps": 24,
+      "distance": 6
+    },
+    "warps": [
+      {
+        "kind": "ripple",
+        "rate": 0.5,
+        "amount": 0.2
+      }
+    ],
+    "colour": {
+      "by": "distance",
+      "spread": 0.3,
+      "palette": "tin"
+    },
+    "finish": {
+      "tone": "plain",
+      "grain": 0.1,
+      "vignette": 0.2
+    }
+  }
+}
