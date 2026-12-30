@@ -1,0 +1,40 @@
+{
+  "id": "eb28bdf3-007a-4354-9305-08c45eaa12db",
+  "kind": "program",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Small patch for the sorter",
+  "line": null,
+  "park_day": 67,
+  "made_at": "2026-12-30T02:46:20.967Z",
+  "body": {
+    "form": {
+      "kind": "grid",
+      "size": 0.6,
+      "count": 5
+    },
+    "space": {
+      "kind": "room",
+      "steps": 24,
+      "distance": 6
+    },
+    "warps": [
+      {
+        "kind": "ripple",
+        "rate": 0.8,
+        "amount": 0.2
+      }
+    ],
+    "colour": {
+      "by": "height",
+      "spread": 0.3,
+      "palette": "bone"
+    },
+    "finish": {
+      "tone": "plain",
+      "grain": 0.2,
+      "vignette": 0.1
+    }
+  }
+}
