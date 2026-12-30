@@ -1,0 +1,40 @@
+{
+  "id": "46ef940b-4f61-4fa8-ab6f-b9196a215eb8",
+  "kind": "program",
+  "version": 1,
+  "revises": null,
+  "series_no": null,
+  "title": "Sorter patch, second pass",
+  "line": null,
+  "park_day": 71,
+  "made_at": "2026-12-30T14:05:29.517Z",
+  "body": {
+    "form": {
+      "kind": "grid",
+      "size": 0.4,
+      "count": 6
+    },
+    "space": {
+      "kind": "room",
+      "steps": 24,
+      "distance": 6
+    },
+    "warps": [
+      {
+        "kind": "fold",
+        "rate": 0.5,
+        "amount": 0.3
+      }
+    ],
+    "colour": {
+      "by": "height",
+      "spread": 0.2,
+      "palette": "bone"
+    },
+    "finish": {
+      "tone": "plain",
+      "grain": 0.1,
+      "vignette": 0.1
+    }
+  }
+}
